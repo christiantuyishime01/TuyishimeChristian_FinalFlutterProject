@@ -1,17 +1,3 @@
 # alu_internship_connect_ltd
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+ALU Internship Connect LTD is a mobile application created with Flutter, and the backend infrastructure is Firebase. The platform is a conduit between ALU students looking for internship experience and ALU's student-led startups. Students can find, explore, and apply to internship, project, and volunteer positions from startups in a centralized platform. The platform also has features for the startup administrator to post opportunities, process the applications, and create their organization's profile in the ALU community. The application features a comprehensive authentication process with role-based access, allowing students and startup admins to access different features and navigate through the system to the degree of their assigned role. Based on the user's role, onboarding flows direct the new user, which helps students and startup admins get started easily.
