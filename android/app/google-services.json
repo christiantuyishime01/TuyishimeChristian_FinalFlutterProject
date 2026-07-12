@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "906310944239",
+    "project_id": "alu-youth-connect-internship",
+    "storage_bucket": "alu-youth-connect-internship.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906310944239:android:9eb11676c75a5b1b21621a",
+        "android_client_info": {
+          "package_name": "com.example.alu_internship_connect_ltd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPnWtvpq20EDuMGfwBiOmAIy8Gda6DKdo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
